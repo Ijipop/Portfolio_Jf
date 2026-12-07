@@ -1,5 +1,3 @@
-import Link from 'next/link'
-import { DEMOS_HUB_LINK_LABEL } from '../demoLabels'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
 import RestaurantDemoGallery from './RestaurantDemoGallery'
@@ -20,9 +18,6 @@ export default function RestaurantDemoPage() {
             <a className={`${styles.btn} ${styles.btnFill}`} href="tel:+15145550123">
               Réserver une table
             </a>
-            <Link className={`${styles.btn} ${styles.btnOutline}`} href="/demos">
-              {DEMOS_HUB_LINK_LABEL}
-            </Link>
           </div>
         </header>
 
@@ -103,8 +98,6 @@ export default function RestaurantDemoPage() {
             <a href="mailto:reservations@lamaisonoree.demo?subject=R%C3%A9servation">
               Réserver par courriel
             </a>
-            {' · '}
-            <Link href="/demos">Plus d’exemples</Link>
           </span>
         </footer>
       </div>

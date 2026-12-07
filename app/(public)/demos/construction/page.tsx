@@ -1,5 +1,3 @@
-import Link from 'next/link'
-import { DEMOS_HUB_LINK_LABEL } from '../demoLabels'
 import DemoResponsiveTopNav from '../DemoResponsiveTopNav'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
@@ -35,9 +33,6 @@ export default function ConstructionDemoPage() {
               <a className={styles.btnPrimary} href="#contact">
                 Demander une soumission
               </a>
-              <Link className={styles.btnGhost} href="/demos">
-                {DEMOS_HUB_LINK_LABEL}
-              </Link>
             </div>
             <div className={styles.stats}>
               <div className={styles.stat}>
@@ -171,7 +166,6 @@ export default function ConstructionDemoPage() {
 
         <footer className={styles.footer}>
           <span>© 2026 Structura</span>
-          <Link href="/demos">Plus d’exemples</Link>
         </footer>
       </div>
     </div>

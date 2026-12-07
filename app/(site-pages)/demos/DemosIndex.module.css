@@ -1,13 +1,22 @@
-/* Hub /demos — Pop Atelier (Phase 6C). Thumbs et grille préservés. */
+/* Hub /demos — Atelier Atlantique. Thumbs et grille préservés. */
 
 .page {
   min-height: 60vh;
   font-family: var(--font-body), "Plus Jakarta Sans", var(--font-inter), system-ui, sans-serif;
   overflow-x: clip;
   background:
-    radial-gradient(ellipse at 12% 0%, rgba(232, 93, 4, 0.07) 0%, transparent 48%),
-    radial-gradient(ellipse at 88% 8%, rgba(90, 70, 140, 0.05) 0%, transparent 42%);
-  color: #1c1917;
+    radial-gradient(
+      ellipse at 12% 0%,
+      color-mix(in srgb, var(--color-accent) 10%, transparent) 0%,
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 88% 8%,
+      color-mix(in srgb, var(--color-emphasis) 7%, transparent) 0%,
+      transparent 42%
+    ),
+    var(--color-bg, #f7f4ef);
+  color: var(--color-ink, #0f3d3e);
 }
 
 .inner {
@@ -23,7 +32,7 @@
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #ea580c;
+  color: var(--color-accent, #2a9d8f);
   margin-bottom: 0.75rem;
 }
 
@@ -34,7 +43,7 @@
   line-height: 1.15;
   margin: 0 0 1rem;
   max-width: 34ch;
-  color: #1c1917;
+  color: var(--color-ink, #0f3d3e);
 }
 
 .lead {
@@ -42,7 +51,7 @@
   line-height: 1.65;
   max-width: 52ch;
   margin: 0 0 2.5rem;
-  color: #44403c;
+  color: var(--color-ink-soft, #3d5c5d);
 }
 
 .aiSection {
@@ -51,9 +60,9 @@
   border-radius: 16px;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  background: rgba(255, 254, 251, 0.82);
-  border: 1px solid rgba(92, 77, 60, 0.16);
-  box-shadow: 0 12px 32px rgba(92, 77, 60, 0.1);
+  background: color-mix(in srgb, var(--color-bg, #f7f4ef) 88%, #fff);
+  border: 1px solid color-mix(in srgb, var(--color-line, #0f3d3e) 16%, transparent);
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--color-ink, #0f3d3e) 8%, transparent);
 }
 
 .aiSectionGrid {
@@ -80,7 +89,7 @@
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #ea580c;
+  color: var(--color-accent, #2a9d8f);
   margin-bottom: 0.65rem;
 }
 
@@ -91,7 +100,7 @@
   line-height: 1.2;
   margin: 0 0 0.85rem;
   max-width: 28ch;
-  color: #1c1917;
+  color: var(--color-ink, #0f3d3e);
 }
 
 .aiLead {
@@ -99,12 +108,12 @@
   font-size: 0.98rem;
   line-height: 1.65;
   max-width: 46ch;
-  color: #44403c;
+  color: var(--color-ink-soft, #3d5c5d);
 }
 
 .aiLead strong {
   font-weight: 700;
-  color: #1c1917;
+  color: var(--color-ink, #0f3d3e);
 }
 
 .aiCaption {
@@ -112,18 +121,18 @@
   font-size: 0.8125rem;
   line-height: 1.55;
   max-width: 46ch;
-  color: #78716c;
+  color: var(--color-ink-faint, #5f7374);
   transition: color 0.22s ease, opacity 0.22s ease;
 }
 
 .aiCaptionActive {
-  color: #57534e;
+  color: var(--color-ink-soft, #3d5c5d);
   opacity: 0.95;
 }
 
 @media (hover: none) {
   .aiCaption {
-    color: #57534e;
+    color: var(--color-ink-soft, #3d5c5d);
     opacity: 0.95;
   }
 }
@@ -135,8 +144,8 @@
   overflow: hidden;
   background: #0f0f0f;
   box-shadow:
-    0 16px 36px rgba(92, 77, 60, 0.14),
-    inset 0 0 0 1px rgba(92, 77, 60, 0.12);
+    0 16px 36px color-mix(in srgb, var(--color-ink, #0f3d3e) 12%, transparent),
+    inset 0 0 0 1px color-mix(in srgb, var(--color-line, #0f3d3e) 12%, transparent);
 }
 
 .grid {
@@ -155,15 +164,17 @@
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
-  background: rgba(255, 254, 251, 0.82);
-  border: 1px solid rgba(92, 77, 60, 0.16);
-  box-shadow: 0 8px 24px rgba(92, 77, 60, 0.1);
+  background: color-mix(in srgb, var(--color-bg, #f7f4ef) 88%, #fff);
+  border: 1px solid color-mix(in srgb, var(--color-line, #0f3d3e) 16%, transparent);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--color-ink, #0f3d3e) 8%, transparent);
 }
 
 .card:hover {
   transform: translateY(-4px);
-  border-color: rgba(234, 88, 12, 0.35);
-  box-shadow: 0 16px 40px rgba(234, 88, 12, 0.12), 0 0 0 1px rgba(234, 88, 12, 0.1);
+  border-color: color-mix(in srgb, var(--color-accent, #2a9d8f) 40%, transparent);
+  box-shadow:
+    0 16px 40px color-mix(in srgb, var(--color-accent, #2a9d8f) 14%, transparent),
+    0 0 0 1px color-mix(in srgb, var(--color-accent, #2a9d8f) 12%, transparent);
 }
 
 .thumb {
@@ -216,14 +227,14 @@
   font-size: 1.125rem;
   font-weight: 700;
   margin: 0 0 0.4rem;
-  color: #1c1917;
+  color: var(--color-ink, #0f3d3e);
 }
 
 .cardDesc {
   font-size: 0.875rem;
   line-height: 1.5;
   margin: 0;
-  color: #57534e;
+  color: var(--color-ink-soft, #3d5c5d);
 }
 
 .back {
@@ -231,13 +242,13 @@
   margin-top: 2.5rem;
   font-size: 0.875rem;
   font-weight: 600;
-  color: #ea580c;
+  color: var(--color-accent, #2a9d8f);
   text-decoration: none;
 }
 
 .back:hover {
   text-decoration: underline;
-  color: #c2410c;
+  color: var(--color-emphasis, #b0892e);
 }
 
 .seoCtaWrap {
