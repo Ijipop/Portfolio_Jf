@@ -55,6 +55,7 @@
 }
 
 .aiSection {
+  margin-top: 2.75rem;
   margin-bottom: 2.75rem;
   padding: clamp(1.35rem, 3vw, 1.85rem);
   border-radius: 16px;
