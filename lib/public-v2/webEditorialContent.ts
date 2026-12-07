@@ -12,7 +12,7 @@ export const WEB_EDITORIAL_FR = {
     eyebrow: 'Création web · Montréal',
     title: 'Un site web qui a de l’allure. Puis qui fait le travail.',
     lead:
-      'Je crée des sites web modernes, rapides et faciles à utiliser. Que vous partiez de zéro ou que votre site ait besoin d’un bon coup de neuf, on va faire ça comme du monde.',
+      'Je crée des sites web modernes, rapides et utiles au quotidien. Que vous partiez de zéro ou d’un site à moderniser, je m’occupe du design et du développement jusqu’à la mise en ligne.',
     ctaProjects: 'Voir mes projets Web',
     ctaContact: 'Parlons de votre projet',
     projectsHref: '/portfolio/projets?type=web',
@@ -90,7 +90,7 @@ export const WEB_EDITORIAL_EN = {
     eyebrow: 'Web design · Montreal',
     title: 'A website that looks sharp — and actually works.',
     lead:
-      'I build modern, fast sites that are easy to use. Whether you’re starting from scratch or your site needs a solid refresh, we’ll do it properly.',
+      'I build modern, fast sites that are useful day to day. Whether you’re starting from scratch or refreshing an existing site, I handle design and development through to launch.',
     ctaProjects: 'See my web projects',
     ctaContact: 'Let’s talk about your project',
     projectsHref: '/portfolio/projets?type=web',
