@@ -5,6 +5,7 @@ import {
   DEMOS_CATALOG,
   DEMO_THUMB_TOKENS,
   HOME_LAB_FEATURED_IDS,
+  getDemoPager,
   getHomeLabFeaturedDemos,
 } from '../demos-catalog'
 
@@ -33,5 +34,22 @@ describe('demos-catalog', () => {
       const rel = demo.previewSrc!.replace(/^\//, '')
       expect(existsSync(path.join(process.cwd(), 'public', rel))).toBe(true)
     }
+  })
+
+  it('calcule prev/next selon l’ordre du hub', () => {
+    const first = getDemoPager('construction')
+    expect(first).toMatchObject({ index: 0, total: 9, prev: null })
+    expect(first?.next?.id).toBe('restaurant')
+
+    const mid = getDemoPager('studio')
+    expect(mid?.prev?.id).toBe('wellness')
+    expect(mid?.next?.id).toBe('spectacle')
+    expect(mid?.index).toBe(4)
+
+    const last = getDemoPager('volt')
+    expect(last).toMatchObject({ index: 8, total: 9, next: null })
+    expect(last?.prev?.id).toBe('galerie')
+
+    expect(getDemoPager('inconnu')).toBeNull()
   })
 })

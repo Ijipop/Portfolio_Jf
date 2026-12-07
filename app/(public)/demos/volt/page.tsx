@@ -1,5 +1,4 @@
 import { Bebas_Neue, Space_Grotesk } from 'next/font/google'
-import Link from 'next/link'
 import DemoResponsiveTopNav from '../DemoResponsiveTopNav'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
@@ -67,7 +66,6 @@ export default function VoltDemoPage() {
           <DemoVitrineAttribution variant="dark" />
           <footer className={styles.footer}>
             <span>{FOOTER.copyright}</span>
-            <Link href="/demos">{FOOTER.backLabel}</Link>
           </footer>
         </div>
       </div>

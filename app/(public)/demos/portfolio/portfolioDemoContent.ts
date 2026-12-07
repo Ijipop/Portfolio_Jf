@@ -119,5 +119,4 @@ export const CONTACT = {
 
 export const FOOTER = {
   copyright: '© 2026 Ijipop',
-  backLabel: 'Plus d’exemples',
 } as const

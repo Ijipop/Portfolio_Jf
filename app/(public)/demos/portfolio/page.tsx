@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import DemoResponsiveTopNav from '../DemoResponsiveTopNav'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
@@ -51,7 +50,6 @@ export default function PortfolioDemoPage() {
 
               <footer className={styles.footer}>
                 <span>{FOOTER.copyright}</span>
-                <Link href="/demos">{FOOTER.backLabel}</Link>
               </footer>
             </div>
           </div>

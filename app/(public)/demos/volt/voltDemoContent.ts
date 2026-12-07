@@ -1,5 +1,3 @@
-import { DEMOS_HUB_LINK_LABEL } from '../demoLabels'
-
 export const BRAND = 'VOLT'
 export const CITY = 'Mile-End · Montréal'
 
@@ -15,7 +13,6 @@ export const HERO = {
   title: 'Trop loud\npour le silence.',
   lead: 'Boutique Mile-End. Pièces rares, drops brutaux, énergie qui claque. Pas de demi-mesure — juste du voltage.',
   ctaPrimary: 'Voir le drop',
-  ctaSecondary: DEMOS_HUB_LINK_LABEL,
 } as const
 
 export const MARQUEE = [
@@ -126,5 +123,4 @@ export const VISIT = {
 
 export const FOOTER = {
   copyright: '© VOLT — démo vitrine Ijipop',
-  backLabel: DEMOS_HUB_LINK_LABEL,
 } as const

@@ -1,6 +1,4 @@
-import Link from 'next/link'
 import ScrollReveal from '@/components/shared/ScrollReveal'
-import { DEMOS_HUB_LINK_LABEL } from '../demoLabels'
 import DemoResponsiveTopNav from '../DemoResponsiveTopNav'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
@@ -41,9 +39,6 @@ export default function TechDemoPage() {
               <a className={`${styles.btn} ${styles.btnPrimary}`} href="#cta">
                 Réserver une démo
               </a>
-              <Link className={`${styles.btn} ${styles.btnGhost}`} href="/demos">
-                {DEMOS_HUB_LINK_LABEL}
-              </Link>
             </div>
           </div>
           <div className={styles.panel} aria-hidden>
@@ -136,7 +131,6 @@ export default function TechDemoPage() {
 
         <footer className={styles.footer}>
           <span>© 2026 NimbusOps</span>
-          <Link href="/demos">Plus d’exemples</Link>
         </footer>
       </div>
     </div>

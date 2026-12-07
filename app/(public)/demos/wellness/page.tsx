@@ -1,5 +1,3 @@
-import Link from 'next/link'
-import { DEMOS_HUB_LINK_LABEL } from '../demoLabels'
 import DemoSocialIconsDecorative from '../DemoSocialIconsDecorative'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
 import styles from './WellnessDemo.module.css'
@@ -22,9 +20,6 @@ export default function WellnessDemoPage() {
             <a className={styles.cta} href="#offres">
               Réserver un soin
             </a>
-            <Link className={styles.secondary} href="/demos">
-              {DEMOS_HUB_LINK_LABEL}
-            </Link>
           </div>
         </header>
 
@@ -100,7 +95,6 @@ export default function WellnessDemoPage() {
 
         <footer className={styles.footer}>
           <span>© 2026 L’Atelier des Marées</span>
-          <Link href="/demos">Plus d’exemples</Link>
         </footer>
       </div>
     </div>

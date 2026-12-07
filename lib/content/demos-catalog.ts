@@ -114,6 +114,28 @@ export function getDemoById(id: string): DemoCatalogEntry | undefined {
   return DEMOS_CATALOG.find((demo) => demo.id === id)
 }
 
+export type DemoPager = {
+  index: number
+  total: number
+  current: DemoCatalogEntry
+  prev: DemoCatalogEntry | null
+  next: DemoCatalogEntry | null
+}
+
+/** Prev/next selon l’ordre éditorial du hub — source unique pour DemoPagerBar. */
+export function getDemoPager(id: string): DemoPager | null {
+  const index = DEMOS_CATALOG.findIndex((demo) => demo.id === id)
+  if (index < 0) return null
+  const total = DEMOS_CATALOG.length
+  return {
+    index,
+    total,
+    current: DEMOS_CATALOG[index]!,
+    prev: index > 0 ? DEMOS_CATALOG[index - 1]! : null,
+    next: index < total - 1 ? DEMOS_CATALOG[index + 1]! : null,
+  }
+}
+
 export function getHomeLabFeaturedDemos(): DemoCatalogEntry[] {
   return HOME_LAB_FEATURED_IDS.map((id) => {
     const demo = getDemoById(id)

@@ -1,6 +1,5 @@
 'use client'
 
-import Link from 'next/link'
 import { useCallback, useEffect, useState } from 'react'
 import { BRAND, CITY, HERO } from '../voltDemoContent'
 import styles from '../VoltDemo.module.css'
@@ -56,9 +55,6 @@ export default function VoltHero() {
         <a className={styles.ctaPrimary} href="#drops">
           {HERO.ctaPrimary}
         </a>
-        <Link className={styles.ctaGhost} href="/demos">
-          {HERO.ctaSecondary}
-        </Link>
       </div>
 
       <div className={styles.heroMeta} aria-hidden>

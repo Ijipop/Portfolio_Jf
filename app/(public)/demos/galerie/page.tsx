@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import DemoVitrineAttribution from '../DemoVitrineAttribution'
 import GalerieDemoGrid from './components/GalerieDemoGrid'
 import GalerieDemoHeader from './components/GalerieDemoHeader'
@@ -13,10 +12,6 @@ export default function GalerieDemoPage() {
         <GalerieDemoHeader />
         <GalerieDemoGrid />
         <GalerieDemoInfo />
-
-        <p className={styles.demosBack}>
-          <Link href="/demos">{FOOTER.backLabel}</Link>
-        </p>
 
         <div className={styles.attributionWrap}>
           <DemoVitrineAttribution />
