@@ -7,12 +7,12 @@ export const metadata: Metadata = {
     absolute: 'Création de sites web à Montréal',
   },
   description:
-    'Sites web modernes, rapides et faciles à utiliser. Création ou refonte — Montréal et partout au Québec.',
+    'Sites web modernes, rapides et utiles au quotidien. Création ou refonte — Montréal et partout au Québec.',
   alternates: { canonical: WEB_LANDING_PATH },
   openGraph: {
     title: 'Création de sites web à Montréal | IJIPOP',
     description:
-      'Je crée des sites web modernes, rapides et faciles à utiliser. Création ou refonte, comme du monde.',
+      'Je crée des sites web modernes, rapides et utiles au quotidien. Design et développement jusqu’à la mise en ligne.',
     url: WEB_LANDING_PATH,
     locale: 'fr_CA',
     siteName: 'Jean-François Lefebvre - Ijipop',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Création de sites web à Montréal | IJIPOP',
-    description: 'Sites modernes, rapides et faciles à utiliser — création ou refonte.',
+    description: 'Sites modernes, rapides et utiles au quotidien — création ou refonte.',
     images: ['/og-default.png'],
   },
 }
